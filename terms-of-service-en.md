@@ -87,7 +87,7 @@ Your account may be temporarily suspended or permanently deleted in the followin
 
 In case of permanent deletion, **you are not entitled to refunds** of any paid amounts (if we introduce paid features in the future).
 
-You can delete your account at any time through the app or by emailing **milorad.strinic@gopro.rs**.
+You can delete your account at any time through the app or by emailing **pridruziseapp@gmail.com**.
 
 ## 7. Venues and Posts
 
@@ -134,7 +134,7 @@ These Terms are interpreted in accordance with the laws of the **Republic of Ser
 
 For all questions about the Terms of Service:
 
-**Email:** milorad.strinic@gopro.rs
+**Email:** pridruziseapp@gmail.com
 
 ---
 

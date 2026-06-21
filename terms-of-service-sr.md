@@ -87,7 +87,7 @@ Tvoj nalog može biti privremeno suspendovan ili trajno obrisan u sledećim slu�
 
 U slučaju trajnog brisanja, **nemaš pravo na povraćaj plaćenih iznosa** (ako u budućnosti uvedemo plaćene funkcije).
 
-Možeš sam/a obrisati svoj nalog u bilo kom trenutku kroz aplikaciju ili slanjem zahteva na **milorad.strinic@gopro.rs**.
+Možeš sam/a obrisati svoj nalog u bilo kom trenutku kroz aplikaciju ili slanjem zahteva na **pridruziseapp@gmail.com**.
 
 ## 7. Lokali i objave
 
@@ -134,7 +134,7 @@ Ovi uslovi se tumače u skladu sa zakonima **Republike Srbije**. Sve sporove koj
 
 Za sva pitanja o uslovima korišćenja:
 
-**Email:** milorad.strinic@gopro.rs
+**Email:** pridruziseapp@gmail.com
 
 ---
 

@@ -8,11 +8,11 @@ Hvala što koristiš aplikaciju **Pridruži se** (u daljem tekstu "aplikacija" i
 
 ## 1. Ko je odgovorno lice za obradu podataka
 
-Aplikacija **Pridruži se** je razvijena i održavana od strane fizičkog lica:
+Aplikaciju **Pridruži se** razvija i održava tim "Pridruži se":
 
-- **Ime:** Milorad Strinic
-- **Email:** milorad.strinic@gopro.rs
-- **Sedište:** Beograd, Srbija
+- **Operator:** Pridruži se
+- **Kontakt email:** pridruziseapp@gmail.com
+- **Lokacija:** Beograd, Srbija
 
 Sva pitanja u vezi sa privatnošću možeš da pošalješ na navedeni email.
 
@@ -97,7 +97,7 @@ Kao korisnik imaš sledeća prava:
 - **Pravo na prenosivost podataka**
 - **Pravo na prigovor**
 
-Za ostvarivanje bilo kog od ovih prava, pošalji email na **milorad.strinic@gopro.rs**. Odgovor garantujemo u roku od **30 dana**.
+Za ostvarivanje bilo kog od ovih prava, pošalji email na **pridruziseapp@gmail.com**. Odgovor garantujemo u roku od **30 dana**.
 
 ## 8. Bezbednost podataka
 
@@ -118,7 +118,7 @@ Ovu politiku možemo ažurirati u budućnosti. Ako napravimo materijalne promene
 
 Sva pitanja, zahtevi i pritužbe u vezi sa privatnošću:
 
-**Email:** milorad.strinic@gopro.rs
+**Email:** pridruziseapp@gmail.com
 
 Ako smatraš da nismo adekvatno odgovorili na tvoj zahtev, imaš pravo da podneseš pritužbu **Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti** Republike Srbije (poverenik.rs).
 

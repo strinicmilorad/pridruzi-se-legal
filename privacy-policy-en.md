@@ -8,10 +8,10 @@ Thank you for using **Pridruži se** ("the app"). This Privacy Policy explains w
 
 ## 1. Data Controller
 
-The **Pridruži se** app is developed and maintained by an individual:
+The **Pridruži se** app is developed and maintained by the "Pridruži se" team:
 
-- **Name:** Milorad Strinic
-- **Email:** milorad.strinic@gopro.rs
+- **Operator:** Pridruži se
+- **Contact email:** pridruziseapp@gmail.com
 - **Location:** Belgrade, Serbia
 
 All privacy-related questions can be sent to the email above.
@@ -97,7 +97,7 @@ As a user, you have the following rights:
 - **Right to data portability**
 - **Right to object**
 
-To exercise any of these rights, email **milorad.strinic@gopro.rs**. We respond within **30 days**.
+To exercise any of these rights, email **pridruziseapp@gmail.com**. We respond within **30 days**.
 
 ## 8. Data Security
 
@@ -118,7 +118,7 @@ We may update this policy in the future. For material changes, we will notify yo
 
 All questions, requests, and complaints regarding privacy:
 
-**Email:** milorad.strinic@gopro.rs
+**Email:** pridruziseapp@gmail.com
 
 If you believe we have not adequately responded to your request, you have the right to file a complaint with the **Commissioner for Information of Public Importance and Personal Data Protection** of the Republic of Serbia (poverenik.rs).
 
