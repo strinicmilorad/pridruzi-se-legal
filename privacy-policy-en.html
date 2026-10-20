@@ -7,11 +7,8 @@
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 20px;
-      color: #222;
-      line-height: 1.6;
+      max-width: 720px; margin: 40px auto; padding: 20px;
+      color: #222; line-height: 1.6;
     }
     h1 { color: #FF6B35; }
     h2 { color: #333; margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 8px; }
@@ -28,7 +25,7 @@
 <body>
 <h1>Privacy Policy — Pridruži se</h1>
 
-<p><strong>Last updated:</strong> June 7, 2026</p>
+<p><strong>Last updated:</strong> October 20, 2026</p>
 
 <p>Thank you for using <strong>Pridruži se</strong> ("the app"). This Privacy Policy explains what data we collect, why, where we store it, and what rights you have as a user.</p>
 
@@ -51,29 +48,33 @@
 <h3>2.1 Data You Provide at Registration</h3>
 
 <ul>
-<li><strong>Email address</strong> — used for login and account-related communication</li>
-<li><strong>Password</strong> — stored exclusively in encrypted form via Firebase Authentication (we never see your password in readable form)</li>
+<li><strong>Sign-in method</strong> — you can register and sign in with <strong>email + password</strong> or with your <strong>Google account</strong> (Google Sign-In). Both methods are fully supported.</li>
+<li><strong>Email address</strong> — used for login and account-related communication. If you use Google Sign-In, we receive your email from Google (with your consent in the OAuth prompt) and it is verified automatically.</li>
+<li><strong>Password</strong> — stored exclusively in encrypted form via Firebase Authentication (we never see your password in readable form). Google Sign-In users do not have a password with us — authentication happens via Google.</li>
+<li><strong>Basic Google account data</strong> (only if you use Google Sign-In) — your name (displayName) and email address from your Google profile. Nothing more — Google Photos, contacts, documents, calendar and other Google data are <strong>not accessible to us</strong> and we do not request them.</li>
 <li><strong>Display name</strong> — publicly visible to other users</li>
-<li><strong>Date of birth</strong> — used to verify you are at least 18 years old (the app is available only to adults)</li>
+<li><strong>Date of birth</strong> — used to verify you are at least 18 years old (the app is available only to adults); stored in the private part of your profile, visible only to you</li>
 <li><strong>Bio</strong> — optional text you can share</li>
-<li><strong>Profile picture</strong> — optional upload from your device</li>
+<li><strong>Profile picture</strong> — optional upload from your device; when you change or remove it, the earlier picture is still stored while your account exists (not visible in the app)</li>
 </ul>
 
 <h3>2.2 Data You Generate by Using the App</h3>
 
 <ul>
-<li><strong>Posts</strong> — text messages you post at specific Belgrade venues (visible to all users, last 6 hours, then auto-deleted)</li>
-<li><strong>Private messages (chat)</strong> — messages exchanged with other users</li>
+<li><strong>Posts</strong> — text messages you post at specific Belgrade venues (visible to all users for 6 hours, then permanently deleted within a few days)</li>
+<li><strong>Private messages (chat)</strong> — messages exchanged with other users. Messages are <strong>end-to-end encrypted</strong>: only the sender and the recipient can read their content. We, Firebase/Google and Expo can see that a message was sent, by whom, to whom and when — not what it says.</li>
+<li><strong>Message key backup (optional)</strong> — if you turn it on, your key for reading messages is stored with us encrypted by a recovery code that only you know. Without that code we cannot unlock it either.</li>
 <li><strong>Friend requests and friends list</strong></li>
 <li><strong>Blocked users list</strong></li>
 <li><strong>Favorite venues list</strong></li>
-<li><strong>Reports of inappropriate content</strong> — stored solely for administrator review</li>
+<li><strong>Reports of inappropriate content</strong> — stored solely for administrator review. When you report a user <strong>from a chat</strong>, the last 10 messages that user sent you (including ones they deleted for everyone) are attached, decrypted on your phone — the only way an administrator can see the content of an encrypted chat. When you report a <strong>post</strong>, a copy of its text and author is kept with the report, since the post itself is deleted after a few days.</li>
 </ul>
 
 <h3>2.3 Technical Data</h3>
 
 <ul>
 <li><strong>Push token</strong> — anonymous device identifier, used exclusively to send push notifications</li>
+<li><strong>Message encryption key</strong> — the private key is stored only on your device, in the phone's protected storage; we hold only the public key (and, if you turn it on, the encrypted backup)</li>
 <li><strong>Location (GPS)</strong> — used <strong>only locally on your device</strong> to display nearby venues; <strong>not sent to our servers</strong> nor stored. The app requests permission only if you activate the "Nearby" filter.</li>
 </ul>
 
@@ -95,7 +96,7 @@
 <ul>
 <li>User profiles, posts, messages, friendships → <strong>Firestore Database</strong></li>
 <li>Passwords → <strong>Firebase Authentication</strong></li>
-<li>Profile images → <strong>Firebase Storage</strong> (when this feature is activated)</li>
+<li>Profile images → <strong>Cloudinary</strong> (an image storage and delivery service)</li>
 </ul>
 
 <h2>4. How We Use Data</h2>
@@ -117,7 +118,9 @@
 
 <ul>
 <li><strong>Firebase / Google Cloud</strong> as the technical service provider (data processor under our instruction)</li>
-<li><strong>Expo Push Notification Service</strong> for delivering push notifications (only your push token, no message content)</li>
+<li><strong>Google (Sign-In provider)</strong> — only if you use Google Sign-In to log in. In that case Google participates in the authentication process and sees that you signed in to the "Pridruži se" app. Google has no access to anything inside the app — messages, posts, friendships, locations. Google's privacy policy applies to that process: policies.google.com/privacy</li>
+<li><strong>Cloudinary</strong> for storing and delivering profile pictures (data processor under our instruction)</li>
+<li><strong>Expo Push Notification Service</strong> for delivering push notifications (your push token and the sender's name; message content is never sent — the notification only says "Nova poruka")</li>
 <li><strong>Other app users</strong> — see your public data (display name, profile picture, bio, public posts) according to the app's functionality</li>
 <li><strong>Legal obligations</strong> — if we are legally required to disclose data to competent authorities</li>
 </ul>
@@ -126,10 +129,11 @@
 
 <ul>
 <li><strong>Active account</strong>: until you delete your account</li>
-<li><strong>Posts</strong>: 6 hours from posting, then automatically deleted</li>
+<li><strong>Posts</strong>: visible for 6 hours from posting, then permanently deleted within a few days</li>
+<li><strong>Profile pictures</strong>: the current one until you change or remove it; earlier ones while your account exists</li>
 <li><strong>Private messages</strong>: until you or the other party delete the chat</li>
-<li><strong>Deleted accounts</strong>: removed from all systems within 30 days</li>
-<li><strong>Reports</strong>: retained for 12 months for statistics and moderation</li>
+<li><strong>Account deletion</strong>: when you ask to delete your account (in the app or by email), it is deactivated at once — other users no longer see you and cannot message you. Unless you restore it by signing in within <strong>30 days</strong>, it is permanently deleted together with your profile, profile pictures, posts, friendships, requests, blocks, favorite venues and message key backup. Messages you sent stay with the people you wrote to (encrypted, readable only by them), and you appear as "Obrisan nalog" (deleted account)</li>
+<li><strong>Reports</strong>: retained for 12 months for statistics and moderation, also after an account is deleted</li>
 </ul>
 
 <h2>7. Your Rights (GDPR)</h2>
@@ -139,7 +143,7 @@
 <ul>
 <li><strong>Right of access</strong> — request a copy of all data we hold about you</li>
 <li><strong>Right to rectification</strong> — edit your profile in the app at any time</li>
-<li><strong>Right to erasure ("right to be forgotten")</strong> — delete your account at any time</li>
+<li><strong>Right to erasure ("right to be forgotten")</strong> — delete your account at any time, in the app (Settings → Obriši nalog) or by email</li>
 <li><strong>Right to restriction of processing</strong></li>
 <li><strong>Right to data portability</strong></li>
 <li><strong>Right to object</strong></li>
@@ -151,6 +155,7 @@
 
 <ul>
 <li>All server communications are encrypted (HTTPS / TLS 1.2+)</li>
+<li>Private messages are end-to-end encrypted (X25519 + XChaCha20-Poly1305): their content is stored in readable form neither in the database nor on your phone. This is also why, when you request a copy of your data, we cannot provide message content — only you have it, in the app</li>
 <li>Passwords are never stored in readable form</li>
 <li>Database access is strictly limited by Firestore Security Rules</li>
 <li>We monitor security advisories and update dependencies regularly</li>

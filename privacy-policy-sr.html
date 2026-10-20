@@ -7,11 +7,8 @@
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 20px;
-      color: #222;
-      line-height: 1.6;
+      max-width: 720px; margin: 40px auto; padding: 20px;
+      color: #222; line-height: 1.6;
     }
     h1 { color: #FF6B35; }
     h2 { color: #333; margin-top: 30px; border-bottom: 1px solid #eee; padding-bottom: 8px; }
@@ -28,7 +25,7 @@
 <body>
 <h1>Politika privatnosti — Pridruži se</h1>
 
-<p><strong>Poslednje ažuriranje:</strong> 7. jun 2026.</p>
+<p><strong>Poslednje ažuriranje:</strong> 20. oktobar 2026.</p>
 
 <p>Hvala što koristiš aplikaciju <strong>Pridruži se</strong> (u daljem tekstu "aplikacija" ili "Pridruži se"). Ova politika privatnosti opisuje koje podatke prikupljamo, zašto, gde ih čuvamo i koja prava imaš kao korisnik.</p>
 
@@ -51,29 +48,33 @@
 <h3>2.1 Podaci koje pružaš pri registraciji</h3>
 
 <ul>
-<li><strong>Email adresa</strong> — koristi se za prijavu i komunikaciju u vezi sa nalogom</li>
-<li><strong>Lozinka</strong> — čuva se isključivo u kriptovanom obliku preko Firebase Authentication servisa (mi nikad ne vidimo tvoju lozinku u čitljivom obliku)</li>
+<li><strong>Način prijave</strong> — možeš da se registruješ i prijavljuješ sa <strong>email adresom + lozinkom</strong> ili sa <strong>Google nalogom</strong> (Google Sign-In). Oba načina su jednako podržani.</li>
+<li><strong>Email adresa</strong> — koristi se za prijavu i komunikaciju u vezi sa nalogom. Ako koristiš Google Sign-In, email dobijamo od Google-a (uz tvoju saglasnost u OAuth prozoru) i on se automatski verifikuje.</li>
+<li><strong>Lozinka</strong> — čuva se isključivo u kriptovanom obliku preko Firebase Authentication servisa (mi nikad ne vidimo tvoju lozinku u čitljivom obliku). Google Sign-In korisnici nemaju lozinku kod nas — autentifikacija ide preko Google-a.</li>
+<li><strong>Osnovni podaci iz Google naloga</strong> (samo ako koristiš Google Sign-In) — tvoje ime (displayName) i email adresa iz Google profila. Ništa više — fotografije iz Google galerije, kontakti, dokumenti, kalendar i druge informacije <strong>nam nisu dostupne</strong> niti ih tražimo.</li>
 <li><strong>Korisničko ime (displayName)</strong> — javno vidljivo drugim korisnicima</li>
-<li><strong>Datum rođenja</strong> — koristi se za verifikaciju da imaš najmanje 18 godina (aplikacija je dostupna samo punoletnim osobama)</li>
+<li><strong>Datum rođenja</strong> — koristi se za verifikaciju da imaš najmanje 18 godina (aplikacija je dostupna samo punoletnim osobama); čuva se u privatnom delu profila, vidljiv samo tebi</li>
 <li><strong>Bio (opis)</strong> — opcioni tekst koji možeš da podeliš sa drugima</li>
-<li><strong>Profilna slika</strong> — opcioni upload sa tvog uređaja</li>
+<li><strong>Profilna slika</strong> — opcioni upload sa tvog uređaja; kad je promeniš ili ukloniš, ranija slika se i dalje čuva dok postoji tvoj nalog (nije vidljiva u aplikaciji)</li>
 </ul>
 
 <h3>2.2 Podaci koje generišeš korišćenjem aplikacije</h3>
 
 <ul>
-<li><strong>Objave</strong> — tekstualne poruke koje postavljaš na pojedinim lokalima u Beogradu (vidljive svim korisnicima, traju 6 sati i automatski se brišu)</li>
-<li><strong>Privatne poruke (chat)</strong> — poruke razmenjene sa drugim korisnicima</li>
+<li><strong>Objave</strong> — tekstualne poruke koje postavljaš na pojedinim lokalima u Beogradu (vidljive svim korisnicima 6 sati, zatim se trajno brišu u roku od nekoliko dana)</li>
+<li><strong>Privatne poruke (chat)</strong> — poruke razmenjene sa drugim korisnicima. Poruke su <strong>end-to-end šifrovane</strong>: njihov sadržaj mogu da pročitaju samo pošiljalac i primalac. Mi, Firebase/Google i Expo vidimo samo da je poruka poslata, ko ju je kome poslao i kada — ne i šta u njoj piše.</li>
+<li><strong>Rezervna kopija ključa za poruke (opciono)</strong> — ako je uključiš, tvoj ključ za čitanje poruka čuva se kod nas šifrovan kodom za vraćanje koji znaš samo ti. Bez tog koda ni mi ne možemo da ga otključamo.</li>
 <li><strong>Zahtevi za prijateljstvo i lista prijatelja</strong></li>
 <li><strong>Lista blokiranih korisnika</strong></li>
 <li><strong>Lista omiljenih lokala</strong></li>
-<li><strong>Prijave neprikladnog sadržaja</strong> — kad prijaviš objavu ili korisnika, prijava se čuva isključivo radi pregleda od strane administratora</li>
+<li><strong>Prijave neprikladnog sadržaja</strong> — kad prijaviš objavu ili korisnika, prijava se čuva isključivo radi pregleda od strane administratora. Kad prijaviš korisnika <strong>iz razgovora</strong>, uz prijavu se šalje i poslednjih 10 poruka koje ti je taj korisnik poslao (uključujući i one koje je obrisao za sve), dešifrovanih na tvom telefonu — to je jedini način da administrator vidi sadržaj šifrovanog razgovora. Kad prijaviš <strong>objavu</strong>, uz prijavu se čuva i kopija njenog teksta i autora, jer se sama objava posle nekoliko dana briše.</li>
 </ul>
 
 <h3>2.3 Tehnički podaci</h3>
 
 <ul>
 <li><strong>Push token</strong> — anonimni identifikator tvog uređaja, koristi se isključivo za slanje push notifikacija (npr. kada ti neko pošalje poruku)</li>
+<li><strong>Ključ za šifrovanje poruka</strong> — privatni ključ se čuva samo na tvom uređaju, u zaštićenom skladištu telefona; kod nas se nalazi samo javni ključ (i, ako je uključiš, šifrovana rezervna kopija)</li>
 <li><strong>Lokacija (GPS)</strong> — koristi se <strong>samo lokalno na tvom uređaju</strong> za prikaz lokala u tvojoj blizini i <strong>ne šalje se na naše servere</strong> niti se čuva. Aplikacija traži dozvolu samo ako sam aktiviraš opciju "U blizini".</li>
 </ul>
 
@@ -95,7 +96,7 @@
 <ul>
 <li>Korisnički profili, objave, poruke, prijateljstva → <strong>Firestore Database</strong></li>
 <li>Lozinke → <strong>Firebase Authentication</strong></li>
-<li>Profilne slike → <strong>Firebase Storage</strong> (kada aktiviramo ovu funkciju)</li>
+<li>Profilne slike → <strong>Cloudinary</strong> (servis za čuvanje i prikaz slika)</li>
 </ul>
 
 <h2>4. Kako koristimo podatke</h2>
@@ -117,7 +118,9 @@
 
 <ul>
 <li><strong>Firebase / Google Cloud</strong> kao tehnički provajder usluge (procesori podataka po našem nalogu)</li>
-<li><strong>Expo Push Notification Service</strong> za isporuku push notifikacija (samo tvoj push token, bez sadržaja)</li>
+<li><strong>Google (Sign-In provajder)</strong> — samo ako koristiš Google Sign-In za prijavu. Google u tom slučaju učestvuje u procesu autentifikacije i vidi da si se prijavio/la na aplikaciju "Pridruži se". Google nema pristup ničemu drugom unutar aplikacije — porukama, objavama, prijateljstvima, lokacijama. Google-ova politika privatnosti važi za taj proces: policies.google.com/privacy</li>
+<li><strong>Cloudinary</strong> za čuvanje i prikaz profilnih slika (procesor podataka po našem nalogu)</li>
+<li><strong>Expo Push Notification Service</strong> za isporuku push notifikacija (tvoj push token i ime pošiljaoca; sadržaj poruke se nikad ne šalje — notifikacija kaže samo "Nova poruka")</li>
 <li><strong>Drugi korisnici aplikacije</strong> — vide tvoje javne podatke (displayName, profilna slika, bio, javne objave) shodno funkcionalnosti aplikacije</li>
 <li><strong>Pravne obaveze</strong> — ako budemo zakonski obavezni da podatke ustupimo nadležnim organima (sud, MUP)</li>
 </ul>
@@ -126,10 +129,11 @@
 
 <ul>
 <li><strong>Aktivan nalog</strong>: dok ne obrišeš nalog</li>
-<li><strong>Objave</strong>: 6 sati od postavljanja, zatim se automatski brišu</li>
+<li><strong>Objave</strong>: vidljive su 6 sati od postavljanja, zatim se trajno brišu u roku od nekoliko dana</li>
+<li><strong>Profilne slike</strong>: trenutna dok je ne promeniš ili ukloniš; ranije slike dok postoji tvoj nalog</li>
 <li><strong>Privatne poruke</strong>: dok ti ili druga strana ne obrišete chat</li>
-<li><strong>Obrisani nalozi</strong>: brišu se u roku od 30 dana iz svih sistema</li>
-<li><strong>Prijave (reports)</strong>: čuvaju se 12 meseci radi statistike i moderacije</li>
+<li><strong>Brisanje naloga</strong>: kad zatražiš brisanje (u aplikaciji ili emailom), nalog se odmah deaktivira — drugi korisnici te više ne vide i ne mogu da ti pišu. Ako ga u roku od <strong>30 dana</strong> ne vratiš ponovnom prijavom, trajno se briše zajedno sa profilom, profilnim slikama, objavama, prijateljstvima, zahtevima, blokadama, omiljenim lokalima i rezervnom kopijom ključa za poruke. Poruke koje si slao/la ostaju kod osoba sa kojima si se dopisivao/la (šifrovane, čitaju ih samo one), a ti se prikazuješ kao „Obrisan nalog“</li>
+<li><strong>Prijave (reports)</strong>: čuvaju se 12 meseci radi statistike i moderacije, i kad je nalog obrisan</li>
 </ul>
 
 <h2>7. Tvoja prava (GDPR)</h2>
@@ -139,7 +143,7 @@
 <ul>
 <li><strong>Pravo pristupa</strong> — možeš da zatražiš kopiju svih podataka koje imamo o tebi</li>
 <li><strong>Pravo na ispravku</strong> — možeš sam/a da menjaš profil u aplikaciji (Edit Profile)</li>
-<li><strong>Pravo na brisanje ("right to be forgotten")</strong> — možeš da obrišeš nalog u bilo kom trenutku</li>
+<li><strong>Pravo na brisanje ("right to be forgotten")</strong> — možeš da obrišeš nalog u bilo kom trenutku, u aplikaciji (Podešavanja → Obriši nalog) ili emailom</li>
 <li><strong>Pravo na ograničenje obrade</strong></li>
 <li><strong>Pravo na prenosivost podataka</strong></li>
 <li><strong>Pravo na prigovor</strong></li>
@@ -151,6 +155,7 @@
 
 <ul>
 <li>Sve komunikacije sa serverima su kriptovane (HTTPS / TLS 1.2+)</li>
+<li>Privatne poruke su end-to-end šifrovane (X25519 + XChaCha20-Poly1305): ni u bazi ni na tvom telefonu sadržaj nije sačuvan u čitljivom obliku. Zato na zahtev za kopiju podataka ne možemo da ti dostavimo sadržaj poruka — imaš ga samo ti, u aplikaciji</li>
 <li>Lozinke se nikada ne čuvaju u čitljivom obliku</li>
 <li>Pristup bazi podataka je strogo ograničen pravilima sigurnosti (Firestore Security Rules)</li>
 <li>Redovno pratimo bezbednosna upozorenja i ažuriramo zavisne biblioteke</li>
